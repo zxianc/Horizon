@@ -185,6 +185,13 @@
         "profile": ["finance-news", "us-stocks", "ai-news", "tech-news"]
       },
       {
+        "name": "Yahoo Finance US Index ETFs",
+        "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=SPY%2CQQQ%2CDIA&region=US&lang=en-US",
+        "enabled": true,
+        "category": "us-markets",
+        "profile": "us-stocks"
+      },
+      {
         "name": "MarketWatch",
         "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
         "enabled": true,
@@ -192,15 +199,6 @@
         "profile": "us-stocks"
       }
     ],
-    "google_news": {
-      "enabled": true,
-      "query": "\"S&P 500\" OR \"Nasdaq futures\" OR \"Dow Jones\" OR \"earnings beat\"",
-      "language": "en",
-      "country": "US",
-      "max_results": 12,
-      "category": "us-markets",
-      "profile": "us-stocks"
-    },
     "reddit": {
       "enabled": true,
       "subreddits": [
