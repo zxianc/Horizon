@@ -290,7 +290,9 @@ def test_appends_profiles_missing_from_configured_order() -> None:
         "ai-news",
         "finance-news",
         "flightsim-news",
+        "science-news",
         "us-stocks",
+        "world-tech",
     ]
 
 

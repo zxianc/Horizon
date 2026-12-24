@@ -1,0 +1,1 @@
+Choose new scientific findings, papers, experimental techniques and discoveries in computing, mathematics, physics, materials, astronomy and other research fields. Prioritize the new finding. Route commercial launches to the corresponding technology profile.

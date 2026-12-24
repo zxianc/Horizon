@@ -36,6 +36,14 @@
       "us-stocks": {
         "threshold": 5.0,
         "topic_dedup": true
+      },
+      "world-tech": {
+        "threshold": 7.0,
+        "topic_dedup": true
+      },
+      "science-news": {
+        "threshold": 7.0,
+        "topic_dedup": true
       }
     }
   },
@@ -65,6 +73,41 @@
         "type": "repo_releases",
         "owner": "triton-lang",
         "repo": "triton",
+        "enabled": true,
+        "profile": "ai-news"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "openai",
+        "repo": "codex",
+        "enabled": true,
+        "profile": "ai-news"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "anthropics",
+        "repo": "claude-code",
+        "enabled": true,
+        "profile": "ai-news"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "ollama",
+        "repo": "ollama",
+        "enabled": true,
+        "profile": "ai-news"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "openai",
+        "repo": "openai-agents-python",
+        "enabled": true,
+        "profile": "ai-news"
+      },
+      {
+        "type": "repo_releases",
+        "owner": "Comfy-Org",
+        "repo": "ComfyUI",
         "enabled": true,
         "profile": "ai-news"
       }
@@ -182,7 +225,12 @@
         "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
         "enabled": true,
         "category": "us-markets",
-        "profile": ["finance-news", "us-stocks", "ai-news", "tech-news"]
+        "profile": [
+          "finance-news",
+          "us-stocks",
+          "ai-news",
+          "tech-news"
+        ]
       },
       {
         "name": "Yahoo Finance US Index ETFs",
@@ -198,6 +246,97 @@
         "enabled": true,
         "category": "us-markets",
         "profile": "us-stocks"
+      },
+      {
+        "name": "Latent Space",
+        "url": "https://www.latent.space/feed",
+        "enabled": true,
+        "category": "ai-agents",
+        "profile": "ai-news"
+      },
+      {
+        "name": "GitHub AI & ML",
+        "url": "https://github.blog/ai-and-ml/feed/",
+        "enabled": true,
+        "category": "ai-coding",
+        "profile": "ai-news"
+      },
+      {
+        "name": "ComfyUI Newsletter",
+        "url": "https://blog.comfy.org/feed",
+        "enabled": true,
+        "category": "generative-media",
+        "profile": "ai-news"
+      },
+      {
+        "name": "Ollama Blog",
+        "url": "https://ollama.com/blog/rss.xml",
+        "enabled": true,
+        "category": "local-ai",
+        "profile": "ai-news"
+      },
+      {
+        "name": "Yahoo Finance China A Shares",
+        "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=000001.SS%2C000300.SS%2C399001.SZ%2CASHR&region=US&lang=en-US",
+        "enabled": true,
+        "category": "a-shares",
+        "profile": "finance-news"
+      },
+      {
+        "name": "中新网财经",
+        "url": "https://www.chinanews.com.cn/rss/finance.xml",
+        "enabled": true,
+        "category": "china-economy",
+        "profile": "finance-news"
+      },
+      {
+        "name": "BBC Technology",
+        "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+        "enabled": true,
+        "category": "international-tech",
+        "profile": [
+          "ai-news",
+          "world-tech"
+        ]
+      },
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/feed/",
+        "enabled": true,
+        "category": "international-tech",
+        "profile": [
+          "ai-news",
+          "world-tech",
+          "science-news"
+        ]
+      },
+      {
+        "name": "Quanta Magazine",
+        "url": "https://www.quantamagazine.org/feed/",
+        "enabled": true,
+        "category": "research",
+        "profile": "science-news"
+      },
+      {
+        "name": "Google Research",
+        "url": "https://research.google/blog/rss/",
+        "enabled": true,
+        "category": "research",
+        "profile": "science-news"
+      },
+      {
+        "name": "ScienceDaily Top Science",
+        "url": "https://www.sciencedaily.com/rss/top/science.xml",
+        "enabled": true,
+        "category": "research",
+        "profile": "science-news"
+      },
+      {
+        "name": "Ars Technica Science",
+        "url": "https://feeds.arstechnica.com/arstechnica/science",
+        "enabled": true,
+        "category": "research",
+        "profile": "science-news"
       }
     ],
     "reddit": {
@@ -236,7 +375,9 @@
             "ai-news",
             "us-stocks",
             "finance-news",
-            "tech-news"
+            "tech-news",
+            "world-tech",
+            "science-news"
           ]
         }
       ]
@@ -251,6 +392,8 @@
       "ai-news",
       "us-stocks",
       "finance-news",
+      "world-tech",
+      "science-news",
       "tech-news",
       "tech-blog"
     ],
