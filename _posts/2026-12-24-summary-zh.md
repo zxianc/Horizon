@@ -6,289 +6,239 @@ lang: zh
 ---
 
 {% raw %}
-> 从 76 条内容中筛选出 11 条重要资讯。
+> 从 94 条内容中筛选出 9 条重要资讯。
 
 ---
 
 **AI 进展**
-1. [荷兰法院命令 Meta 停止在荷兰销售智能眼镜并限制录音用于 AI 训练](#item-ai-news-1) ⭐️ 8.0/10
-2. [腾讯混元发布并开源 Hy4.1 flash 模型](#item-ai-news-2) ⭐️ 8.0/10
-3. [Fermion Research Neutrino-2：4.8 GB 内存中的 26B 推理模型](#item-ai-news-3) ⭐️ 7.0/10
-4. [OpenAI 在 ChatGPT 与 Codex 推出声音生成](#item-ai-news-4) ⭐️ 7.0/10
-5. [Datasette Edit 发布：浏览器内创建和编辑 SQLite，可选接入 Datasette Agent 与 OpenRouter](#item-ai-news-5) ⭐️ 6.0/10
-6. [Fireworks AI 评测：DeepSeek V4.1 Flash 编程得分比肩 GPT-6.3 Astra，单次推理成本约 1/44](#item-ai-news-6) ⭐️ 6.0/10
-7. [Claude Code Projects 新增项目间消息传递功能](#item-ai-news-7) ⭐️ 6.0/10
+1. [荷兰法院禁止 Meta 销售带摄像头智能眼镜](#item-ai-news-1) ⭐️ 8.0/10
+2. [Fermion Research 发布 Neutrino-2：4.8 GB 的 26B 推理模型](#item-ai-news-2) ⭐️ 7.0/10
+3. [OpenAI 为 ChatGPT 和 Codex 推出文本生成音频功能](#item-ai-news-3) ⭐️ 7.0/10
+4. [腾讯混元发布并开源 Hy4.1 flash：220B/12B 激活 MoE 与 1M 上下文](#item-ai-news-4) ⭐️ 7.0/10
+5. [Claude Code Projects 支持项目间消息传递](#item-ai-news-5) ⭐️ 7.0/10
 
 **财经新闻**
-1. [特朗普签署农业法案，强化农业安全网并推迟 SNAP 削减](#item-finance-news-1) ⭐️ 8.0/10
-2. [美国宣布中美贸易休战延长六个月至 2027 年 7 月 10 日](#item-finance-news-2) ⭐️ 8.0/10
-3. [SK 海力士计划 2027 年通过基金向 AI 和半导体投资 100 亿美元](#item-finance-news-3) ⭐️ 7.0/10
-4. [路透社：追觅搁置香港 IPO 并转向京东纾困](#item-finance-news-4) ⭐️ 7.0/10
+1. [路透社：追觅搁置 2027 年赴港 IPO 并裁员约万人](#item-finance-news-1) ⭐️ 8.0/10
+2. [特朗普签署农业法案，推迟 SNAP 削减](#item-finance-news-2) ⭐️ 7.0/10
+3. [SK 海力士计划 2027 年通过基金投资 100 亿美元于 AI 和半导体](#item-finance-news-3) ⭐️ 7.0/10
+4. [美中延长贸易休战六个月，特朗普权衡 AI 芯片出口法案](#item-finance-news-4) ⭐️ 7.0/10
 
 ---
 
 ## AI 进展
 
 <a id="item-ai-news-1"></a>
-### [荷兰法院命令 Meta 停止在荷兰销售智能眼镜并限制录音用于 AI 训练](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) ⭐️ 8.0/10
+### [荷兰法院禁止 Meta 销售带摄像头智能眼镜](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602) ⭐️ 8.0/10
 
-荷兰法院已命令 Meta 停止在荷兰销售智能眼镜，并禁止其处理荷兰居民的录音或将其用于训练 AI 模型；该命令仅适用于荷兰，范围、期限与上诉状态在现有材料中未获核实。
+荷兰法院对 Meta 发出禁令，要求其停止在荷兰销售带摄像头智能眼镜，理由是存在可预见的滥用以及未能充分保护被录制旁观者的隐私，违反 AVG/GDPR。评论者将裁决描述为仅针对 Meta、仅限荷兰且仍可上诉，具体法律细节部分来自其非正式翻译。
 
-hackernews · jacquesm · 12月24日 11:23 · [社区讨论](https://news.ycombinator.com/item?id=51036098)
+hackernews · dkams · 12月24日 11:45 · [社区讨论](https://news.ycombinator.com/item?id=51036267)
 
-**「背景」** 此前，荷兰团体已请求法院在更强隐私保障和明确录制指示落实前，立即叫停 Meta 智能眼镜销售。
+**「背景」** 据外部报道，作出裁决的是阿姆斯特丹地区法院，禁令要求 Meta 立即停止在荷兰销售相关眼镜。报道还称法院禁止处理荷兰居民的录制内容或将其用于训练 AI，并设有每日罚款；这些细节未见于所给帖文正文，需以裁决原文核实。
 
-**「影响」** 据 CNBC 与 AP 报道，法院以隐私风险为由要求立即停止销售（tool-2-1、tool-2-2）；实际影响限于荷兰市场，并同时禁止 Meta 处理荷兰居民录音或将其用于 AI 模型训练。
+**「影响」** 对荷兰消费者而言，Meta 须停止销售该产品；但这一后果目前仅限于荷兰和 Meta，且裁决仍可上诉。
 
-**「社区讨论」** rapnie 指出诉讼也涉及 Luxottica 和 Ray-Ban 品牌，并称后者的品牌压力鲜被提及；Vinnl 提到原告之一 The Firewall 提供了第一方报道。bluescrn 与 jjallen 质疑为何眼镜摄像头引发强烈反对而街头和商店摄像头已很普遍，BurnGpuBurn 则援引法官关于旁观者须自行判断是否被拍摄的论述。
+**「社区讨论」** 评论者 irdc 的非正式翻译称，法院认定 Meta 因未充分保护被拍摄者隐私而违反 AVG/GDPR，且禁令仅针对 Meta、可上诉；rapnie 补充称 Luxottica 与 RayBan 也涉诉，但品牌几乎未被提及；altairprime 引述裁决还禁止处理荷兰居民录音或用于训练 AI。bluescrn 则质疑，在智能手机和监控摄像头已无处不在的情况下，为何单独对眼镜摄像头反应强烈。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://suryaanow.com/article/dutch-groups-launch-legal-battle-halt-sales-meta-smart-glasses">Dutch Groups Launch Legal Battle to Halt Sales of Meta Smart Glasses</a></li>
-<li><a href="https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html">Dutch court orders Meta to halt sales of smart glasses in ...</a></li>
-<li><a href="https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f">Dutch court bans sales of Meta glasses | AP News</a></li>
+<li>Dutch court bans Meta AI smart glasses sales and AI training</li>
+<li>Meta smart glasses Netherlands sales ban by Amsterdam court - Meta Platforms (NASDAQ:META)</li>
+<li>Dutch court bans Meta camera glasses: sales must stop, fines start January 18 | The Company Chronicle</li>
 
 </ul>
 </details>
 
-**标签**: `#regulation`, `#privacy`, `#AI training data`, `#smart glasses`, `#Netherlands`
+**标签**: `#regulation`, `#gdpr-privacy`, `#meta-smart-glasses`, `#wearable-ai`, `#netherlands-court-ruling`
 
 ---
 
 <a id="item-ai-news-2"></a>
-### [腾讯混元发布并开源 Hy4.1 flash 模型](https://mp.weixin.qq.com/s?src=11&amp;amp;timestamp=1798096080&amp;amp;ver=7167&amp;amp;signature=MaeB1Lm*NsHIONrjx0odosrgFnXSCctkWTL68FPNWgX2w*ZB6aSSiBAEoshe8fzK-BGJpYN90u2r3bWixE25RqcUQiHplk2peY3hsnK6*pIZ7USzto7ei6sFSIaDIsH4&amp;amp;new=1&amp;amp;poc_token=HN3ELGujhgsgIcDa4snq06FfJnSwH8w_cgv5Ho_c) ⭐️ 8.0/10
+### [Fermion Research 发布 Neutrino-2：4.8 GB 的 26B 推理模型](https://www.fermionresearch.com/research/neutrino-2/) ⭐️ 7.0/10
 
-12 月 24 日，腾讯混元发布并开源 Hy4.1 flash：总参数 2200 亿、每 token 激活 120 亿，支持图文输入和 100 万 token 上下文，厂商自报 OSWorld 2.1 任务成功率为 74.9%，较 Hy4 flash 提升 6.8 个百分点，定价与 Hy4 flash 持平。旗舰 Hy4 同步更新，声称减少过度思考、更省 token，价格不变。
+Fermion Research 发布 Neutrino-2，宣称将 26B 推理模型压缩至 4.8 GB，以推动本地部署；但推理引擎似为专有、未发现开源仓库，且缺乏独立基准验证，相关性能仍属未经验证的厂商声明。
 
-telegram · zaihuapd · 12月24日 07:34
+hackernews · thrtythreeforty · 12月24日 06:01 · [社区讨论](https://news.ycombinator.com/item?id=51033885)
 
-**「背景」** 此前的 Hy4 flash 同样为总参数 2200 亿（含 640 亿 Engram 参数）、每 token 激活 120 亿，并被腾讯称为当时最具性价比的 Hy 模型。Hy4.1 flash 延续了相同的总参数与激活参数规模，同时补充图文输入和 100 万 token 上下文，并主打办公、前端开发与电脑操作能力。
+**「背景」** Neutrino-2 以 26.4B 参数的循环推理模型 Inkling-2-Mini 为基线，厂商称其压缩约 10.87 倍至 4.80 GB，并在九项基准上保留官方发布版 98.8% 的准确率。该发布的核心主张是大幅降低显存占用，而非提升模型能力。
 
-**「影响」** OSWorld 2.1 用于评估电脑操作代理在长程工作流中的表现，因此 74.9% 的分数若经独立验证，将关系到开源权重模型在办公自动化代理场景中的可用性。但该成绩目前为腾讯自报、尚无独立验证，开发者在选型时仍需在自有任务上复测。
+**「影响」** 若厂商数据成立，4.8 GB 权重有望让 26B 级推理模型进入 16 GB 内存设备，其公布的无风扇 MacBook Air 超过 100 tok/s、单张 H100 达 2,073 tok/s，以及 Fermion-KV 下 131K 上下文占用 6.3 GB 内存等结果尚待独立复现。
+
+**「社区讨论」** sbinnee 表示未找到其 Python 包的开源仓库，认为引擎似为专有并倾向继续使用 llamacpp；freakynit 则搭建了 OpenAI 兼容的公共端点，在租用的 RTX 3090 上实测聚合 201.7 tok/s、最多 8 个并发请求，但因模型限制在并发时关闭了 MTP 头。mobilemidget 称在 3090 上使用 opencode 时速度不错但会反复检查代码，1dom 则怀疑其与 sub-2-bit 量化版本比较的公平性。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://huggingface.co/tencent/Hy4.1-flash">tencent / Hy 4 . 1 - flash · Hugging Face</a></li>
-<li><a href="https://github.com/Tencent-Hunyuan/Hy4-flash">GitHub - Tencent - Hunyuan / Hy 4 - flash · GitHub</a></li>
-<li>OSWorld 2.1: Evaluating computer-use agents on long-horizon workflows</li>
+<li>Neutrino-2: Frontier 26B Reasoning in 4.8 GB · Fermion Research</li>
+<li>Neutrino-2: A 26B Reasoning Model Squeezed to 4.8GB, Explained | MindStudio</li>
+<li>FermionResearch/Neutrino-2 · Hugging Face</li>
+<li><a href="https://www.fermionresearch.com/research/neutrino-2/">Neutrino - 2 : Frontier 26 B Reasoning in 4 . 8 GB · Fermion Research</a></li>
 
 </ul>
 </details>
 
-**标签**: `#open-weights`, `#model-release`, `#computer-use-agents`, `#mixture-of-experts`, `#Tencent-Hunyuan`
+**标签**: `#local inference`, `#model optimization`, `#reasoning models`, `#memory efficiency`, `#proprietary engine`
 
 ---
 
 <a id="item-ai-news-3"></a>
-### [Fermion Research Neutrino-2：4.8 GB 内存中的 26B 推理模型](https://www.fermionresearch.com/research/neutrino-2/) ⭐️ 7.0/10
+### [OpenAI 为 ChatGPT 和 Codex 推出文本生成音频功能](https://deploymentsafety.openai.com/sound) ⭐️ 7.0/10
 
-Fermion Research 的 Neutrino-2 宣称可在 4.8 GB 内存中运行 26B 规模推理模型，定位为本地推理；目前可公开使用的仅是社区成员架设的 OpenAI 兼容演示端点，模型能力与基准尚未独立验证，推理引擎似乎为专有。
+OpenAI 为 ChatGPT 和 Codex 推出文本生成音频功能，面向 Go 及以上付费用户开放，可按文字描述生成音效、环境声、器乐和语音；该功能由新训练的模型驱动，不支持编辑已有录音。系统在生成前后各设一道审查，并嵌入谷歌 DeepMind 的 SynthID 水印；OpenAI 称自残和性内容类的综合拦截率最低，分别为 96.3% 和 96.6%。
 
-hackernews · thrtythreeforty · 12月24日 06:01 · [社区讨论](https://news.ycombinator.com/item?id=51033885)
+telegram · zaihuapd · 12月24日 04:16
 
-**「背景」** 据 Fermion Research 页面，Neutrino-2 将 26.4B 参数的循环推理模型压缩约 11 倍到 4.8 GB，同时保留官方版本 98.8% 的准确率；该比较基线是官方发布版，而非其他厂商模型。页面还称，搭配 Fermion-KV 可在 6.3 GB 内存中支持 131K 上下文，并在无风扇 16 GB MacBook Air 上持续达到 102.1 tok/s。
+**「背景」** OpenAI 帮助中心将该能力描述为可在 ChatGPT 和 Codex 中生成并叠加高保真立体声音效、环境声、器乐和语音，用于视频、动画、游戏等创作。有报道将此次发布视为对既有声音生成功能的改进，并指出当前版本不支持编辑已有录音或提供 API 访问。
 
-**「影响」** 对本地开发者而言，若这些数据可复现，4.8 GB 的占用意味着中端 GPU 和笔记本也能承载 26B 级推理；但第三方整理指出，32K 上下文下依赖 Fermion-KV 时吞吐约 98.9 tok/s，去掉推测头后原始解码降至 44.4 tok/s，说明收益与特定运行时配置强相关。
-
-**「社区讨论」** 开放性与基准可比性是主要保留意见：sbinnee 找不到该 Python 包的开源仓库，表示会继续使用 llama.cpp，并质疑其是否会明显强于 Gemma；1dom 则因对比对象是低于 2-bit 的量化版本而保持怀疑。freakynit 提供了租用 RTX 3090 上的 OpenAI 兼容公开端点，称在禁用 MTP 头、最多 8 并发下实测聚合吞吐 201.7 tok/s；mobilemidget 用 opencode 测试时速度良好，但出现反复检查代码和重复思考。
+**「影响」** 对创作者而言，付费用户可直接通过文字描述生成音效、环境声、器乐和语音素材，但现有录音无法在该功能中编辑，限制了后期修改与二次处理。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.fermionresearch.com/research/neutrino-2/">Neutrino-2: Frontier 26B Reasoning in 4.8 GB · Fermion Research</a></li>
-<li>Run Neutrino-2 Locally: MacBook Air and NVIDIA GPU Setup Guide | MindStudio</li>
+<li><a href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">Generating sound in ChatGPT and Codex - OpenAI Help Center</a></li>
+<li><a href="https://windowsforum.com/news/openai-adds-text-to-audio-generation-to-chatgpt-and-codex-without-editing-or-api-access.458269/">OpenAI Adds Text-to-Audio Generation to ChatGPT and Codex ...</a></li>
+<li><a href="https://www.thetechoutlook.com/new-release/software-apps/openai-improves-sound-generation-in-chatgpt-and-codex/">OpenAI improves sound generation in ChatGPT and Codex</a></li>
 
 </ul>
 </details>
 
-**标签**: `#local inference`, `#reasoning models`, `#quantization`, `#memory efficiency`, `#proprietary engine`
+**标签**: `#OpenAI`, `#音频生成`, `#ChatGPT`, `#Codex`, `#SynthID`
 
 ---
 
 <a id="item-ai-news-4"></a>
-### [OpenAI 在 ChatGPT 与 Codex 推出声音生成](https://deploymentsafety.openai.com/sound) ⭐️ 7.0/10
+### [腾讯混元发布并开源 Hy4.1 flash：220B/12B 激活 MoE 与 1M 上下文](https://mp.weixin.qq.com/s?src=11&amp;amp;timestamp=1798096080&amp;amp;ver=7167&amp;amp;signature=MaeB1Lm*NsHIONrjx0odosrgFnXSCctkWTL68FPNWgX2w*ZB6aSSiBAEoshe8fzK-BGJpYN90u2r3bWixE25RqcUQiHplk2peY3hsnK6*pIZ7USzto7ei6sFSIaDIsH4&amp;amp;new=1&amp;amp;poc_token=HN3ELGujhgsgIcDa4snq06FfJnSwH8w_cgv5Ho_c) ⭐️ 7.0/10
 
-OpenAI 在 ChatGPT 和 Codex 中推出声音生成，面向 Go 及以上付费方案，可按文字描述生成音效、环境声、器乐和语音；功能由新训练模型驱动，不支持编辑已有录音。系统在生成前后各设一道审查，并为音频嵌入 Google DeepMind 的 SynthID 水印；OpenAI 称自残和性内容类的综合拦截率最低，分别为 96.3% 和 96.6%。
+腾讯混元于 12 月 24 日发布并开源 Hy4.1 flash，总参数 2200 亿、每个 token 仅激活 120 亿，支持图文输入和 100 万 token 上下文，定价与 Hy4 flash 持平。据所给摘要，其 OSWorld 2.1 任务成功率为 74.9%，较 Hy4 flash 提升 6.8 个百分点，旗舰 Hy4 也同步更新以减少过度思考并节省 token，但摘要未说明许可条款，且缺少独立复现与官方细节核验。
 
-telegram · zaihuapd · 12月24日 04:16
+telegram · zaihuapd · 12月24日 07:34
 
-**「背景」** 据外部报道，该功能定位为专用文本生成音频模型，付费计划从 Go 档开始（报道称为每月 8 美元），覆盖 ChatGPT 网页与桌面端，提供立体声音效并设有用量限制。报道同时指出，目前尚无 API。
+**「背景」** 前代 Hy4 flash 已同为开源模型，据掘金文章其总参数约 220B、每 token 激活约 12B、上下文为 1M，并采用混合注意力、LatentMoE、Engram 与 DFly2 等设计（tool-1-3）。OSWorld 2.1 是包含 108 项长程工作流的电脑操作基准，按二元完成度计分（tool-2-1, tool-2-3）。
 
-**「影响」** 对创作者和审核方而言，OpenAI 称其公开溯源验证工具可识别 OpenAI 生成内容中的 SynthID 水印或 C2PA 清单，并已支持验证受支持的音频文件。该功能本身不支持编辑已有录音。
+**「影响」** 对希望低成本部署电脑操作智能体的开发者，开源权重、1M 上下文和持平定价可能降低试错门槛；但摘要未公布许可条款、部署条件或独立复现结果，实际可用性需以官方模型卡和本地测试为准。
 
 <details><summary>参考链接</summary>
 <ul>
-<li>ChatGPT Sound Generation in Codex: Pricing, Limits and SynthID - i10X News</li>
-<li>ChatGPT Sound Generation: Plans, Limits, Codex &amp; Rules</li>
-<li>ChatGPT Sound Generation: What It Can and Can’t Make</li>
-<li><a href="https://help.openai.com/en/articles/8912793-provenance-signals-in-openai-generated-content">Provenance signals in OpenAI-generated content</a></li>
-<li><a href="https://openai.com/index/advancing-content-provenance/">Advancing content provenance for a safer, more ... - OpenAI</a></li>
-<li><a href="https://help.openai.com/en/articles/8912793-c2pa-in-dall-e-3#.webm">Provenance signals (Content Credentials, SynthID) in OpenAI ...</a></li>
+<li>腾讯混元 Hy4 flash 开源：混合注意力、LatentMoE、Engram 与 DFly2 架构拆解按模型卡拆解腾 - 掘金</li>
+<li><a href="https://benchlm.ai/benchmarks/osworld-2-1">OSWorld 2.1 leaderboard: partial scores on all 108 tasks</a></li>
+<li><a href="https://llm-stats.com/benchmarks/osworld">OSWorld Leaderboard - llm-stats.com</a></li>
 
 </ul>
 </details>
 
-**标签**: `#OpenAI`, `#audio generation`, `#multimodal AI`, `#SynthID`, `#content moderation`
+**标签**: `#腾讯混元`, `#开放权重`, `#混合专家模型`, `#电脑操作智能体`, `#长上下文`
 
 ---
 
 <a id="item-ai-news-5"></a>
-### [Datasette Edit 发布：浏览器内创建和编辑 SQLite，可选接入 Datasette Agent 与 OpenRouter](https://simonwillison.net/2026/Dec/23/datasette-edit/) ⭐️ 6.0/10
+### [Claude Code Projects 支持项目间消息传递](https://x.com/ClaudeDevs/status/2135828462955081861) ⭐️ 7.0/10
 
-Datasette 推出浏览器工具 Datasette Edit（edit.datasette.io），用于创建、修改和清理 SQLite 数据库文件。其文件操作完全在浏览器内完成，并可选通过 Datasette Agent 后端，使用用户现有的 OpenRouter 账户进行 AI 探索和清理。
-
-rss · Simon Willison · 12月23日 23:55
-
-**「背景」** Datasette Edit 由 Datasette Lite 演化而来；后者通过 WebAssembly 和 Pyodide 在浏览器中运行完整的服务端 Datasette Python 应用 \[tool-1-1\]\[tool-1-2\]。新工具将目标转向完全在浏览器内运行的私有文件操作，其可选 AI 能力则依托 Datasette Agent，该项目被介绍为用于分析 SQLite 数据的 AI 助手 \[tool-2-2\]。
-
-**「影响」** 用户可以通过浏览器直接处理 SQLite 文件；如需 AI 探索或清理，则要连接 Datasette Agent 并使用自己的 OpenRouter 账户。
-
-<details><summary>参考链接</summary>
-<ul>
-<li>GitHub - simonw/datasette-lite: Datasette running in your browser using WebAssembly and Pyodide · GitHub</li>
-<li>Running the full server-side Datasette Python app in the browser with service workers and Pyodide</li>
-<li><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">Datasette Agent - an AI assistant for analyzing data in SQLite ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Datasette`, `#SQLite`, `#browser-based AI`, `#OpenRouter`, `#data cleaning`
-
----
-
-<a id="item-ai-news-6"></a>
-### [Fireworks AI 评测：DeepSeek V4.1 Flash 编程得分比肩 GPT-6.3 Astra，单次推理成本约 1/44](https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents) ⭐️ 6.0/10
-
-Fireworks AI 于 12 月 23 日发布评测称，DeepSeek V4.1 Flash 在编程基准 DeepSWE 上得分 80%，GPT-6.3 Astra 为 77.8%，差距在统计误差内；两者的单次尝试成本分别为 0.16 美元和 6.98 美元，前者约为后者的 1/44。该结果来自厂商自发布的评测，现有证据仅为二手摘要：若仅统计每次尝试均解出的任务，Astra 领先，且成本仅包含推理费用、不含人工审核。
-
-telegram · zaihuapd · 12月24日 03:00
-
-**「基准背景」** DeepSWE 是 Datacurve 推出的长程软件工程基准，用原创任务考察编程代理的仓库探索和多文件修改能力。此次对比聚焦两个模型在该基准上的得分与单次尝试成本，而非同一机构的既有版本对比。
-
-**「实际影响」** 若该结果成立，构建编程代理的团队可能以更低的单次推理成本获得接近前沿模型的基准表现，但需权衡稳定性差异，并把人工审核等未计入成本纳入总体评估。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://deepswe.datacurve.ai/">DeepSWE measures frontier coding agents on original, long-horizon...</a></li>
-<li><a href="https://deepswe.net/">DeepSWE Benchmark : GPT vs Claude for Agentic Coding</a></li>
-
-</ul>
-</details>
-
-**标签**: `#benchmark evaluation`, `#coding agents`, `#inference cost`, `#open models`, `#vendor-reported results`
-
----
-
-<a id="item-ai-news-7"></a>
-### [Claude Code Projects 新增项目间消息传递功能](https://x.com/ClaudeDevs/status/2135828462955081861) ⭐️ 6.0/10
-
-据 Telegram 二手转述，Claude Code Projects 现已支持项目间互相发送消息：每个项目保持独立上下文，用户可让 Claude 向另一项目发消息并把结果带回当前对话。该功能面向 Pro、Max 和 Ultra 用户开放，但该条目未提供主公告链接、上线时间或性能细节。
+Claude Code Projects 新增项目间消息功能，用户可要求 Claude 向另一个项目发送消息，并将结果带回当前对话，每个项目保持独立上下文。该功能面向 Pro、Max 和 Ultra 用户开放。
 
 telegram · zaihuapd · 12月24日 09:31
 
-**「背景」** Claude Code 是 Anthropic 面向终端和 IDE 的智能体编程工具（tool-1-1）；第三方指南称 Projects 处于公开测试阶段，面向 Pro、Max 和 Ultra 用户，可在 claude.ai/code、桌面应用和 Claude 移动应用中使用（tool-1-3）。与此前仅在单一项目内工作的方式相比，此次更新让多个各自持有独立上下文的项目之间能够互相传递任务与结果。
+**「背景」** Claude Code 是 Anthropic 的代理式编程工具，官方页面称可通过 Pro、Max、Ultra、Team、Enterprise 计划或 Claude Console 账户访问。此次项目间消息功能按现有说明仅面向 Pro、Max 和 Ultra 用户。
 
-**「影响」** 对开发者而言，这可能减少在多个项目之间手动复制上下文、搬运中间结果的需要，便于组织跨仓库的多项目智能体工作流。不过所给信息未说明消息如何回传、是否有调用限制或并发约束。
+**「影响」** 对于已订阅上述套餐的开发者，这提供了在独立项目上下文之间转发任务并取回结果的流程，可能减少跨项目工作时手动复制结果的需要。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://claude.com/product/claude-code">Claude Code by Anthropic | AI coding agent and assistant</a></li>
-<li><a href="https://omniscio.com/guides/claude-code-projects">Claude Code Projects : hand Claude a stream of work</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Claude Code`, `#AI agents`, `#developer tools`, `#multi-project workflows`, `#Anthropic`
+**标签**: `#Claude Code`, `#agentic coding`, `#multi-project orchestration`, `#Anthropic`, `#developer tools`
 
 ---
 
 ## 财经新闻
 
 <a id="item-finance-news-1"></a>
-### [特朗普签署农业法案，强化农业安全网并推迟 SNAP 削减](https://www.cnbc.com/2026/12/23/trump-farm-bill.html) ⭐️ 8.0/10
+### [路透社：追觅搁置 2027 年赴港 IPO 并裁员约万人](https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24) ⭐️ 8.0/10
 
-特朗普签署了自 2018 年以来美国首部农业法案，为农业安全网提供支持，并推迟了对 SNAP（补充营养援助计划，即食品援助）的削减。报道称，这项法案的受益方包括乙醇行业、美国牛肉生产商和 SNAP 食品援助领取者，但报道未给出具体金额或削减规模。
+路透社援引约 20 名知情人士称，追觅已搁置原计划 2027 年赴港 IPO，员工人数在四个月内减少约 1 万人，降至 1.3 万人，随后转向京东寻求支持。报道称，其依赖的地方国资出资承诺因审批收紧而受阻，公司还关停了卫星、造车和航空业务。
+
+telegram · zaihuapd · 12月24日 10:17
+
+**「背景」** 追觅以扫地机器人起家，旗下创投平台 Sky Factory 近两年投资了 80 多家初创企业；路透查阅企业登记文件发现，其 29 只关联基金中有 23 只获地方政府参投，累计承诺出资 142 亿元（约 20 亿美元），而 2026 年 6 月地方基金审批收紧后出资受阻。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://finance.yahoo.com/economy/policy/articles/exclusive-chinas-dreame-went-2-091956555.html?fr=sycsrp_catchall">Exclusive-How China&#x27;s Dreame went from $2 billion in state ...</a></li>
+<li><a href="https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24/">EXCLUSIVE: How China&#x27;s Dreame went from $2 billion in state ...</a></li>
+<li><a href="https://www.thestar.com.my/business/business-news/2026/12/24/how-china039s-dreame-went-from-us2bil-in-state-pledges-to-bailout">How China&#x27;s Dreame went from US$2bil in state pledges to bailout</a></li>
+
+</ul>
+</details>
+
+**标签**: `#China tech`, `#state capital`, `#corporate distress`, `#layoffs`, `#IPO`
+
+---
+
+<a id="item-finance-news-2"></a>
+### [特朗普签署农业法案，推迟 SNAP 削减](https://www.cnbc.com/2026/12/23/trump-farm-bill.html) ⭐️ 7.0/10
+
+特朗普周三签署了 2018 年以来首部农业法案，为农业安全网项目以及乙醇和牛肉生产商提供支持，并推迟 SNAP（补充营养援助计划，即食品券）的削减。
 
 rss · CNBC US · 12月23日 22:19
 
-**「背景」** 上一部农业法案于 2018 年生效；据《纽约时报》报道，许多美国农民在 2026 年已是连续第三或第四年利润微薄，原因是化肥、燃料和农机等投入成本居高不下，而农作物价格低迷。另有报道提到，柴油和化肥价格在美伊战争期间大幅上涨，而此前特朗普与中国的贸易争端也扰乱了美国农作物出口，进一步压缩了种植者的收入。
+**「背景」** 据《纽约时报》报道，这项法案在国会因 SNAP 削减争议经历长时间僵持后通过。路透报道称，这是一项五年期、规模近 1.4 万亿美元的一揽子计划，内容包括提高农场贷款上限、允许乙醇混合汽油全年销售等。
 
-**「影响」** 据多家媒体报道，这项为期五年的法案将原定的 SNAP 削减推迟两年，并推迟各州在 SNAP 费用分摊上的要求，从而在短期内维持对低收入家庭的食品援助；同时，法案扩大汽油中乙醇的掺混，使乙醇产业和牛肉生产商受益。
+**「影响」** 对依赖 SNAP 的家庭而言，原定营养援助调整将推迟两年；部分牛肉的零售商则须开始标注原产国。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html">Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed</a></li>
 <li><a href="https://www.yahoo.com/news/politics/articles/trump-sign-first-farm-bill-110933073.html">Trump signs first US farm bill since 2018 as growers struggle with...</a></li>
-<li>Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts</li>
-<li>A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law - OPB</li>
-<li>WATCH: House passes farm bill, delaying SNAP cost-sharing mandate for states | PBS News</li>
+<li><a href="https://apnews.com/article/farm-bill-ethanol-beef-labeling-snap-b66ccf5bf06ad3c5d432c1cedb57c8aa">Senate passes 5-year farm bill to bolster agriculture support | AP News</a></li>
+<li><a href="https://www.yahoo.com/news/politics/articles/trump-sign-first-farm-bill-110933073.html">Trump signs first US farm bill since 2018 as growers struggle with high...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#farm bill`, `#agriculture policy`, `#SNAP`, `#food assistance`, `#US policy`
-
----
-
-<a id="item-finance-news-2"></a>
-### [美国宣布中美贸易休战延长六个月至 2027 年 7 月 10 日](https://www.zaobao.com.sg/news/world/story20261224-10199781) ⭐️ 8.0/10
-
-美国财政部长贝森特 12 月 23 日宣布，美中已同意将釜山贸易协议延长六个月，至 2027 年 7 月 10 日，双方将继续维持较低关税并放宽稀土等出口限制；中方尚未证实这一延期。特朗普正权衡是否签署国会通过的对华芯片出口限制法案，中方表示若签署将采取坚决措施。
-
-telegram · zaihuapd · 12月24日 01:32
-
-**「背景」** 釜山协议于 2025 年 10 月达成；此前特朗普政府从 2025 年初起对华加征关税，部分中国输美商品税率一度升至 145%。该协议此前已延期至 2027 年 1 月。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce">US and China agree to extend trade truce for another... | The Guardian</a></li>
-
-</ul>
-</details>
-
-**标签**: `#US-China trade`, `#tariffs`, `#trade policy`, `#rare earths`, `#semiconductor export controls`
+**标签**: `#farm bill`, `#agriculture policy`, `#SNAP`, `#ethanol`, `#beef producers`
 
 ---
 
 <a id="item-finance-news-3"></a>
-### [SK 海力士计划 2027 年通过基金向 AI 和半导体投资 100 亿美元](https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html) ⭐️ 7.0/10
+### [SK 海力士计划 2027 年通过基金投资 100 亿美元于 AI 和半导体](https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html) ⭐️ 7.0/10
 
-SK 海力士表示，将在 2027 年通过一只受管理的基金投资 100 亿美元，用于寻找核心芯片业务之外的 AI 和半导体机会。
+韩国芯片制造商 SK 海力士表示，将在 2027 年通过一只受管理的基金投资 100 亿美元，用于其核心芯片业务以外的 AI 和半导体领域机会。该计划是公司公布的前瞻性安排，基金结构和出资方式尚未披露。
 
 rss · CNBC US · 12月24日 10:21
 
-**「背景」** 该计划在监管披露文件中公布；SK 海力士主营存储芯片，此举意在核心业务之外寻找 AI 与半导体机会。
+**「背景」** 据 Investing.com 报道，该投资额为 13.4 万亿韩元；《华尔街日报》报道，此举正值 SK 海力士录得创纪录利润、对 AI 芯片需求信心增强之际。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.finam.ru/publications/item/sk-hynix-investiruet-10-mlrd-v-ii-i-poluprovodniki-v-2027-godu-20261224-0952/">SK Hynix инвестирует $ 10 млрд в ИИ и полупроводники в 2027 году</a></li>
+<li><a href="https://finance.yahoo.com/technology/ai/articles/sk-hynix-invest-10-billion-002820602.html?fr=sycsrp_catchall">SK Hynix to invest $10 billion in AI, semiconductor fund</a></li>
+<li><a href="https://www.wsj.com/tech/ai/sk-hynix-to-begin-next-year-with-10-billion-ai-bet-41ec24cd">SK Hynix to Begin Next Year With $10 Billion AI Bet - WSJ</a></li>
 
 </ul>
 </details>
 
-**标签**: `#semiconductors`, `#AI investment`, `#SK Hynix`, `#corporate strategy`, `#capital allocation`
+**标签**: `#semiconductors`, `#AI investment`, `#SK Hynix`, `#corporate investment`, `#managed fund`
 
 ---
 
 <a id="item-finance-news-4"></a>
-### [路透社：追觅搁置香港 IPO 并转向京东纾困](https://www.reuters.com/business/retail-consumer/how-chinas-dreame-went-2-billion-state-pledges-bailout-2026-12-24) ⭐️ 7.0/10
+### [美中延长贸易休战六个月，特朗普权衡 AI 芯片出口法案](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) ⭐️ 7.0/10
 
-路透社援引约 20 名知情人士报道，追觅科技在依赖地方政府基金累计承诺出资 142 亿元人民币后，已搁置 2027 年赴港 IPO 计划，并转向京东寻求纾困。
+美国与中国同意将双边贸易休战再延长六个月至 2027 年 7 月 10 日，美国财长贝森特宣布了这一消息，中方暂未证实。特朗普同时在权衡是否签署国会已通过的法案，该法案将收紧对华 AI 芯片出口限制，中方表示若签署将采取坚决措施。
 
-telegram · zaihuapd · 12月24日 10:17
+rss · CNBC US · 12月23日 22:12
 
-**「背景」** 追觅科技 2017 年成立，主要生产吸尘器、吹风机等家用电器；京东集团 12 月 22 日发表声明称决定向其注资，但未披露注资金额、股权比例和投后估值。
+**「背景」** 这一休战源于 2025 年 10 月达成的釜山协议，双方同意维持较低关税并放宽稀土等出口限制，并已在今年 9 月延期至 2027 年 1 月。
 
-**「影响」** 在地方基金审批收紧后，追觅员工四个月内减少约 1 万人至 1.3 万人，卫星、造车与航空业务已陆续关停。
+**「影响」** 对两国进出口企业而言，休战延长意味着现有较低关税安排至少再维持六个月，短期避免因协议到期而面临关税变动。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://zh.wikipedia.org/wiki/%E8%BF%BD%E8%A7%85%E7%A7%91%E6%8A%80">追觅科技 - 维基百科，自由的百科全书</a></li>
-<li><a href="https://www.sohu.com/a/1118538499_121124371">京东注资追觅能助力其走出困境吗？_公司_资金_声明</a></li>
+<li>US and China Agree to Extend Trade Truce to July 10, 2027, US Officials Say</li>
 
 </ul>
 </details>
 
-**标签**: `#Dreame`, `#China local government funds`, `#IPO`, `#layoffs`, `#JD.com bailout`
+**标签**: `#U.S.-China trade`, `#trade truce`, `#export controls`, `#AI chips`, `#trade policy`
 
 ---
 {% endraw %}
