@@ -1,34 +1,53 @@
-name: Deploy Docs
+name: Horizon Daily
 
 on:
+  schedule:
+    - cron: '0 0 * * *' # 08:00 Asia/Shanghai
+  workflow_dispatch:
   push:
     branches: [main]
-    paths: ['docs/**', 'skills/horizon/**', 'LICENSE', '.github/workflows/deploy-docs.yml']
-  workflow_dispatch:
+    paths: ['.github/workflows/deploy-docs.yml', 'data/config.github.json']
+
+concurrency: horizon-daily
 
 jobs:
-  deploy:
+  daily:
     runs-on: ubuntu-latest
+    timeout-minutes: 55
     permissions:
       contents: write
-    env:
-      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
-
+      pages: write
+      id-token: write
+    environment: github-pages
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v6
-
-      - name: Package Horizon skill
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen
+      - name: Generate Chinese digest
+        env:
+          TEAMOROUTER_API_KEY: ${{ secrets.TEAMOROUTER_API_KEY }}
         run: |
-          mkdir -p docs/downloads
-          git archive --format=zip --prefix=horizon/ --add-file=LICENSE \
-            --output=docs/downloads/horizon-skill.zip HEAD:skills/horizon
-
-      - name: Deploy to GitHub Pages
+          test -n "$TEAMOROUTER_API_KEY"
+          uv run --frozen horizon --config data/config.github.json --hours 24
+          test -s "$(find docs/_posts -name '*-summary-zh.md' -print -quit)"
+      - name: Archive daily posts
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./docs
           keep_files: true
-          publish_branch: gh-pages
           enable_jekyll: true
+      - uses: actions/checkout@v6
+        with:
+          ref: gh-pages
+          path: archive
+      - uses: actions/configure-pages@v5
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./archive
+          destination: ./_site
+      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/deploy-pages@v4
