@@ -6,6 +6,11 @@ on:
     types: [completed]
     branches: [main]
   workflow_dispatch:
+    inputs:
+      start_part:
+        description: First part to send when resuming an interrupted delivery
+        type: number
+        default: 1
 
 permissions:
   contents: read
@@ -18,12 +23,14 @@ jobs:
        (github.event.workflow_run.conclusion == 'success' &&
         github.event.workflow_run.event == 'schedule'))
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-          sparse-checkout: scripts
+          sparse-checkout: |
+            scripts
+            src/ai
       - uses: actions/checkout@v6
         with:
           ref: gh-pages
@@ -33,4 +40,5 @@ jobs:
       - name: Send latest published Chinese digest
         env:
           HORIZON_WEBHOOK_URL: ${{ secrets.HORIZON_WEBHOOK_URL }}
-        run: python scripts/notify_woa.py
+          START_PART: ${{ inputs.start_part }}
+        run: python -m scripts.notify_woa
