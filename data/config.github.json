@@ -182,7 +182,7 @@
         "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
         "enabled": true,
         "category": "us-markets",
-        "profile": "us-stocks"
+        "profile": ["finance-news", "us-stocks", "ai-news", "tech-news"]
       },
       {
         "name": "MarketWatch",
@@ -192,6 +192,15 @@
         "profile": "us-stocks"
       }
     ],
+    "google_news": {
+      "enabled": true,
+      "query": "\"S&P 500\" OR \"Nasdaq futures\" OR \"Dow Jones\" OR \"earnings beat\"",
+      "language": "en",
+      "country": "US",
+      "max_results": 12,
+      "category": "us-markets",
+      "profile": "us-stocks"
+    },
     "reddit": {
       "enabled": true,
       "subreddits": [

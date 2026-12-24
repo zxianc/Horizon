@@ -5,4 +5,6 @@ Evaluate the significance of a development for US equities, including the S&P 50
 - 6 for a well-sourced company development with a clear business or US market consequence.
 - 0–5 for unrelated international news, general politics, personal finance, trading tips, price targets, rumors, promotional content and routine price moves without context. Apply this ceiling to stories without a concrete US equities connection.
 
+Apply a hard maximum of 5 to a macro release, trade agreement or policy announcement without actual US index, sector or listed-company evidence. Reserve higher scores for reports centered on equities. A forecast alone or a reference to a market benchmark in the headline is insufficient.
+
 Prefer original filings and reported results. Use three to five specific tags.
