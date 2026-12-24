@@ -1,0 +1,36 @@
+name: Notify WPS IM
+
+on:
+  workflow_run:
+    workflows: ["Horizon Daily"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.event == 'schedule'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - uses: actions/checkout@v6
+        with:
+          ref: gh-pages
+          path: archive
+          persist-credentials: false
+          sparse-checkout: _posts
+      - name: Send latest published Chinese digest
+        env:
+          HORIZON_WEBHOOK_URL: ${{ secrets.HORIZON_WEBHOOK_URL }}
+        run: python scripts/notify_woa.py
