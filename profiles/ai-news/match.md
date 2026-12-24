@@ -1,0 +1,1 @@
+Choose this profile for changes in AI capabilities, research, tools, infrastructure, adoption or regulation. For an AI company's earnings or share price, prefer the US equities profile when listed in the US. Choose general technology for unrelated software updates.

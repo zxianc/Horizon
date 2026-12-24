@@ -18,15 +18,23 @@
     "default_profile": "tech-news",
     "profile_settings": {
       "tech-news": {
-        "threshold": 7.0,
+        "threshold": 9.0,
         "topic_dedup": true
       },
       "tech-blog": {
-        "threshold": 4.0,
-        "topic_dedup": false
+        "threshold": 8.0,
+        "topic_dedup": true
       },
       "finance-news": {
         "threshold": 7.0,
+        "topic_dedup": true
+      },
+      "ai-news": {
+        "threshold": 6.0,
+        "topic_dedup": true
+      },
+      "us-stocks": {
+        "threshold": 6.0,
         "topic_dedup": true
       }
     }
@@ -37,35 +45,35 @@
         "type": "user_events",
         "username": "karpathy",
         "enabled": true,
-        "profile": "tech-news"
+        "profile": "ai-news"
       },
       {
         "type": "repo_releases",
         "owner": "vllm-project",
         "repo": "vllm",
         "enabled": true,
-        "profile": "tech-news"
+        "profile": "ai-news"
       },
       {
         "type": "repo_releases",
         "owner": "sgl-project",
         "repo": "sglang",
         "enabled": true,
-        "profile": "tech-news"
+        "profile": "ai-news"
       },
       {
         "type": "repo_releases",
         "owner": "triton-lang",
         "repo": "triton",
         "enabled": true,
-        "profile": "tech-news"
+        "profile": "ai-news"
       }
     ],
     "hackernews": {
       "enabled": true,
       "fetch_top_stories": 30,
       "min_score": 150,
-      "profile": "tech-news"
+      "profile": "ai-news"
     },
     "rss": [
       {
@@ -73,14 +81,14 @@
         "url": "https://simonwillison.net/atom/everything/",
         "enabled": true,
         "category": "ai-tools",
-        "profile": "tech-news"
+        "profile": "ai-news"
       },
       {
         "name": "vLLM Blog",
         "url": "https://vllm.ai/blog/rss.xml",
         "enabled": true,
         "category": "llm-inference",
-        "profile": "tech-blog",
+        "profile": "ai-news",
         "content_extractor": "trafilatura"
       },
       {
@@ -111,7 +119,7 @@
         "url": "https://newsletter.semianalysis.com/feed",
         "enabled": true,
         "category": "semiconductors",
-        "profile": "tech-news"
+        "profile": "ai-news"
       },
       {
         "name": "LWN.net",
@@ -119,6 +127,69 @@
         "enabled": false,
         "category": "linux-kernel",
         "profile": "tech-news"
+      },
+      {
+        "name": "OpenAI News",
+        "url": "https://openai.com/news/rss.xml",
+        "enabled": true,
+        "category": "ai-models",
+        "profile": "ai-news"
+      },
+      {
+        "name": "Google AI",
+        "url": "https://blog.google/technology/ai/rss/",
+        "enabled": true,
+        "category": "ai-models",
+        "profile": "ai-news"
+      },
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/feed.xml",
+        "enabled": true,
+        "category": "ai-research",
+        "profile": "ai-news"
+      },
+      {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "enabled": true,
+        "category": "ai-industry",
+        "profile": "ai-news"
+      },
+      {
+        "name": "Federal Reserve",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "enabled": true,
+        "category": "monetary-policy",
+        "profile": "finance-news"
+      },
+      {
+        "name": "CNBC Economy",
+        "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+        "enabled": true,
+        "category": "macro",
+        "profile": "finance-news"
+      },
+      {
+        "name": "CNBC Earnings",
+        "url": "https://www.cnbc.com/id/15839135/device/rss/rss.html",
+        "enabled": true,
+        "category": "earnings",
+        "profile": "us-stocks"
+      },
+      {
+        "name": "CNBC US",
+        "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+        "enabled": true,
+        "category": "us-markets",
+        "profile": "us-stocks"
+      },
+      {
+        "name": "MarketWatch",
+        "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+        "enabled": true,
+        "category": "us-markets",
+        "profile": "us-stocks"
       }
     ],
     "reddit": {
@@ -131,7 +202,7 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 60,
-          "profile": "tech-news"
+          "profile": "ai-news"
         },
         {
           "subreddit": "LocalLLaMA",
@@ -140,7 +211,7 @@
           "time_filter": "day",
           "fetch_limit": 10,
           "min_score": 60,
-          "profile": "tech-news"
+          "profile": "ai-news"
         }
       ],
       "users": [],
@@ -154,8 +225,10 @@
           "enabled": true,
           "fetch_limit": 20,
           "profile": [
-            "tech-news",
-            "finance-news"
+            "ai-news",
+            "us-stocks",
+            "finance-news",
+            "tech-news"
           ]
         }
       ]
@@ -167,13 +240,24 @@
   "digest": {
     "max_items": 100,
     "profile_order": [
+      "ai-news",
+      "us-stocks",
+      "finance-news",
       "tech-news",
-      "tech-blog",
-      "finance-news"
+      "tech-blog"
     ],
-    "category_groups": {},
+    "category_groups": {
+      "general": {
+        "categories": [
+          "tech-news",
+          "tech-blog"
+        ],
+        "limit": 3
+      }
+    },
     "default_group": "other",
-    "default_group_limit": null
+    "default_group_limit": null,
+    "group_by": "profile"
   },
   "webhook": {
     "enabled": false,

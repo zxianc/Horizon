@@ -1,0 +1,1 @@
+Choose this profile for US equity indices, US-listed companies including ADRs, earnings, guidance, buybacks, IPOs and events with specific consequences for US equities. Route broad macroeconomic releases to finance and AI product or research announcements to AI developments.
