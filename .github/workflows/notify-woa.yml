@@ -14,6 +14,9 @@ on:
 
 permissions:
   contents: read
+  actions: read
+
+concurrency: horizon-woa
 
 jobs:
   notify:
@@ -25,6 +28,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Verify scheduled run actually published today's digest
+        id: published
+        if: github.event_name == 'workflow_run'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DAILY_RUN_ID: ${{ github.event.workflow_run.id }}
+        run: |
+          jobs=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$DAILY_RUN_ID/jobs")
+          if jq -e '.jobs | any(.name == "daily" and .conclusion == "success")' <<< "$jobs" >/dev/null; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
@@ -38,7 +52,10 @@ jobs:
           persist-credentials: false
           sparse-checkout: _posts
       - name: Send latest published Chinese digest
+        if: github.event_name == 'workflow_dispatch' || steps.published.outputs.ready == 'true'
         env:
           HORIZON_WEBHOOK_URL: ${{ secrets.HORIZON_WEBHOOK_URL }}
           START_PART: ${{ inputs.start_part }}
-        run: python -m scripts.notify_woa
+        run: |
+          test -s "archive/_posts/$(date -u +%F)-summary-zh.md"
+          python -m scripts.notify_woa

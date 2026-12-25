@@ -3,6 +3,7 @@ name: Horizon Daily
 on:
   schedule:
     - cron: '0 0 * * *' # 08:00 Asia/Shanghai
+    - cron: '37 0 * * *' # 08:37 fallback if the first trigger was missed
   workflow_dispatch:
   push:
     branches: [main]
@@ -11,7 +12,32 @@ on:
 concurrency: horizon-daily
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+    outputs:
+      delivered: ${{ steps.history.outputs.delivered }}
+    steps:
+      - name: Check today's WPS deliveries before running the scheduled digest
+        id: history
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          today=$(date -u +%F)
+          runs=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/notify-woa.yml/runs?branch=main&created=$today&per_page=100")
+          if jq -e '.workflow_runs | any(.conclusion == "success" or .status != "completed")' <<< "$runs" >/dev/null; then
+            echo "delivered=true" >> "$GITHUB_OUTPUT"
+            echo "WPS delivery already completed or in progress for $today."
+          elif jq -e '.workflow_runs | any(.conclusion == "failure" or .conclusion == "cancelled")' <<< "$runs" >/dev/null; then
+            echo "::error::Check the last accepted WPS part and resume with start_part."
+            exit 1
+          fi
+
   daily:
+    needs: check
+    if: needs.check.outputs.delivered != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 55
     permissions:
