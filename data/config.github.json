@@ -1,19 +1,9 @@
 {
   "ai": {
-    "models": [
-      {
-        "provider": "openai",
-        "model": "deepseek-flash-1214-free",
-        "base_url": "https://api.teamorouter.cn/v1",
-        "api_key_env": "TEAMOROUTER_API_KEY"
-      },
-      {
-        "provider": "openai",
-        "model": "deepseek-flash-1214",
-        "base_url": "https://api.teamorouter.cn/v1",
-        "api_key_env": "TEAMOROUTER_API_KEY"
-      }
-    ],
+    "provider": "openai",
+    "model": "deepseek-flash-1214",
+    "base_url": "https://api.teamorouter.cn/v1",
+    "api_key_env": "TEAMOROUTER_API_KEY",
     "temperature": 0.3,
     "max_tokens": 8192,
     "throttle_sec": 1,
