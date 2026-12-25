@@ -57,37 +57,8 @@ jobs:
           TEAMOROUTER_API_KEY: ${{ secrets.TEAMOROUTER_API_KEY }}
         run: |
           test -n "$TEAMOROUTER_API_KEY"
-          python - <<'PY'
-          import json
-          import os
-          from pathlib import Path
-          from urllib.error import HTTPError
-          from urllib.request import Request, urlopen
-
-          config = json.loads(Path("data/config.github.json").read_text())
-          ai = config["ai"]
-          probe = Request(
-              ai["base_url"] + "/chat/completions",
-              headers={"Authorization": "Bearer " + os.environ[ai["api_key_env"]],
-                       "Content-Type": "application/json"},
-              data=json.dumps({
-                  "model": ai["model"],
-                  "messages": [{"role": "user", "content": "Reply OK"}],
-                  "max_tokens": 64,
-              }).encode(),
-          )
-          try:
-              with urlopen(probe, timeout=60) as response:
-                  json.load(response)
-          except HTTPError as exc:
-              if exc.code != 402 or json.load(exc)["error"]["type"] != "free_request_quota_exhausted":
-                  raise
-              ai["model"] = "deepseek-flash-1214"
-          print("Selected model:", ai["model"])
-          Path("data/config.json").write_text(json.dumps(config))
-          PY
-          uv run --frozen horizon --hours 24
-          test -s "$(find docs/_posts -name '*-summary-zh.md' -print -quit)"
+          uv run --frozen horizon --config data/config.github.json --hours 24
+          test -s "docs/_posts/$(date -u +%F)-summary-zh.md"
       - name: Archive daily posts
         uses: peaceiris/actions-gh-pages@v4
         with:
