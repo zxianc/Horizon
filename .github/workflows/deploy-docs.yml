@@ -2,8 +2,7 @@ name: Horizon Daily
 
 on:
   schedule:
-    - cron: '0 0 * * *' # 08:00 Asia/Shanghai
-    - cron: '37 0 * * *' # 08:37 fallback if the first trigger was missed
+    - cron: '20 1 * * *' # 09:20 Asia/Shanghai
   workflow_dispatch:
   push:
     branches: [main]
